@@ -6,3 +6,5 @@
 * Keying with the keyboard or a mouse button.
 * Optionally play a sidetone.
 * Indication of sending.
+* Allow using hostnames instead of requiring IP addresses.
+* IPv6 support.
