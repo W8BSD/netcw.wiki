@@ -5,3 +5,4 @@
 * Iambic keying... use CTS for right paddle, DSR for left paddle.
 * Keying with the keyboard or a mouse button.
 * Optionally play a sidetone.
+* Indication of sending.
