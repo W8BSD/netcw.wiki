@@ -7,3 +7,4 @@
 * Indication of sending.
 * Allow using hostnames instead of requiring IP addresses.
 * IPv6 support.
+* Support multiple "connections" (ie: multicast)
